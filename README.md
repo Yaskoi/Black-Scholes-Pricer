@@ -17,13 +17,13 @@ The program uses the **Black-Scholes formula** to compute option prices and prov
 - Accurate pricing using the closed-form Black-Scholes solution  
 
 ## Example
-Spot Price of the underlying: 100
-Strike: 105
-Time until maturity: 1
-Free-risk rate: 0.05
-Volatility: 0.2
-Price of a call : 8.02135
-Price of a put : 7.12269
+- Spot Price of the underlying: 100  
+- Strike: 105  
+- Time until maturity: 1  
+- Free-risk rate: 0.05  
+- Volatility: 0.2  
+- **Price of a call** : 8.02135  
+- **Price of a put** : 7.12269  
 
 
 ## Requirements
